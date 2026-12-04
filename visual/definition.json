@@ -1,0 +1,19 @@
+{
+  "id": "com.clodhub.base-forms",
+  "name": "Base UI forms",
+  "kind": "component",
+  "status": "example",
+  "package": "pkg:clod/com.clodhub/base-forms",
+  "version": "0.1.0",
+  "ports": [
+    {
+      "id": "form",
+      "name": "Form",
+      "direction": "output",
+      "kind": "interface",
+      "type": "com.clodhub/form",
+      "version": "1.0.0"
+    }
+  ],
+  "settings": []
+}

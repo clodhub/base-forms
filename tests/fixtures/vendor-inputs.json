@@ -1,0 +1,834 @@
+[
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/control/FieldControl.mjs",
+    "digest": "b1a02a3ddf921a49d9f42be7958225c13e026262c5044018f59429e06dd9e0ce",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/control/FieldControlDataAttributes.mjs",
+    "digest": "f04058d309b29a1d00883ecd974ff532e0d621a009df3afccc83b1b762a3691e",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/description/FieldDescription.mjs",
+    "digest": "8ceb3461d620dcb7c188fded21a7271347adbace95ee744ef8650c31353549c4",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/description/FieldDescriptionDataAttributes.mjs",
+    "digest": "f04058d309b29a1d00883ecd974ff532e0d621a009df3afccc83b1b762a3691e",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/error/FieldError.mjs",
+    "digest": "2b6466ff9fd291d49641c11b8692417c96b1055755b948fc40c42bafb518af5e",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/error/FieldErrorDataAttributes.mjs",
+    "digest": "9180bf25dad5d09bcf299d6ab43a2da85f5b86e6896ea2fd3a6cfecb2cecb733",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/index.mjs",
+    "digest": "7a7c94b03f9eb42d2a2140a5bf136dc0309e8564d10401d73b1e914257ef6e40",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/index.parts.mjs",
+    "digest": "fc0de462b9206107b3be8a6119111fcd9c6679e8508e6cf2bbdd261b4c8f996a",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/item/FieldItem.mjs",
+    "digest": "6150ec7c43486c18772f003274887b66b4fde4087dcfe2b8a634a1954eb9bb5d",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/item/FieldItemContext.mjs",
+    "digest": "d6cd730826c1ff7104c16cb47c3d713197c3df01b8feec4eac89d54fbc4e7182",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/item/FieldItemDataAttributes.mjs",
+    "digest": "f04058d309b29a1d00883ecd974ff532e0d621a009df3afccc83b1b762a3691e",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/label/FieldLabel.mjs",
+    "digest": "74cbec434519b8ae25f759f64daf55fa561f2ef32e99d793372746f8b39d951e",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/label/FieldLabelDataAttributes.mjs",
+    "digest": "f04058d309b29a1d00883ecd974ff532e0d621a009df3afccc83b1b762a3691e",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/root/FieldRoot.mjs",
+    "digest": "f9520da4596b6cbb9a194213d7b99ee1d0d26665f2851d31fb28a21db36a017d",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/root/FieldRootDataAttributes.mjs",
+    "digest": "819642145ad1049c86dc375dd34adbd12f612eb417df7dca839051e326cd479e",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/root/useFieldValidation.mjs",
+    "digest": "e988ba665e63336abf87f328797f636efc090ec8b40605ee743bed87c479e80f",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/utils/getCombinedFieldValidityData.mjs",
+    "digest": "1c1084fb7b8a4a2122c93798bfa14621d3d78ab03aee40557834b68bb6f8f458",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "field/validity/FieldValidity.mjs",
+    "digest": "ce6c9708060d166f452b269cdb3c66d3a44f071c7898530719c439a728380a9a",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "fieldset/root/FieldsetRootContext.mjs",
+    "digest": "0a85247cae825e164b0ded071fa98fb1a85fee7a2530057edd2a6206a2fc104b",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "floating-ui-react/utils.mjs",
+    "digest": "98f0dd83f227ffde1538ced68bda95ef25c420fd065c603427159b4908fde319",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "floating-ui-react/utils/composite.mjs",
+    "digest": "a710d19b83d5983a8bfa9c123e129bc3ad2a01560bf5f791a13cd572d49079dd",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "floating-ui-react/utils/constants.mjs",
+    "digest": "9ca7d94aa8ce47b00dc6f1241ce222fa433edfb922807091dad5e627401f105b",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "floating-ui-react/utils/element.mjs",
+    "digest": "01141f3b492c2a21a1cbbc4c6c15db108d5b7c2e326bcc711a41e15be55038e7",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "floating-ui-react/utils/event.mjs",
+    "digest": "2ab49565b061e344f315a30524cdaad58b2048ce25f26084b6503c8c4f878d11",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "floating-ui-react/utils/nodes.mjs",
+    "digest": "31db32365fdd3520b41c15abb050b666880c3482d9c2c336c0650dbe02ec91a1",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "floating-ui-react/utils/tabbable.mjs",
+    "digest": "06d71b5bc8a6957577f5a65238059604ddc44a56ef089bd3b221bdfd63f3dc06",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "form/Form.mjs",
+    "digest": "6154c4649a9abd4d655578e719249289125e01480f014e6813d9cd1c0eaed5db",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "form/index.mjs",
+    "digest": "8f9b80ead233568ee86d45531dbae32890fe9042df71eba764542359eb877c91",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/TransitionStatusDataAttributes.mjs",
+    "digest": "47784f474a68c4f93b43f9b11f2ce36180af67242bc63697faa88a50ab2d197e",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/createBaseUIEventDetails.mjs",
+    "digest": "9affdb690697b38b8ab942cfc155597bc864eb2134479bcd8403edc05cdf13ea",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/field-constants/constants.mjs",
+    "digest": "46781b553a469ac0954a66892c2ce9ae823577bc33c6c16af829e2e8d384e3fe",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/field-register-control/useFieldControlRegistration.mjs",
+    "digest": "dc93f3e812f226bc2eef5b8b3ae6adf9869463a4bb253daa3ba21c23e37d9bcf",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/field-register-control/useRegisterFieldControl.mjs",
+    "digest": "1da79fd278d0ef41a34e9998f707ae96b958ae86eeb18ffe9db15b680668a328",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/field-root-context/FieldRootContext.mjs",
+    "digest": "26278cbfc9f24d0a6b6cbfa414d1bf28f365017295390ed4d9073459cc44ea8d",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/field-root-context/useSetFieldFocused.mjs",
+    "digest": "5c747314ce67717eaa11726ec78966063f9704ebd94a291d0de34fd1b4ef7c01",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/form-context/FormContext.mjs",
+    "digest": "bdb48fddb3f89fd96bcea2f152fa15aefd60a2e6cf1790fc0d57fc4166100fc6",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/getStateAttributesProps.mjs",
+    "digest": "4f4875695d017fbf7d606ade90331001156b82b2d870dbc05c492f1079741c89",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/labelable-provider/LabelableContext.mjs",
+    "digest": "45eb8657d1c89cf0323568e1206188f48cd2da33e54009cbadfd4899b621ae3e",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/labelable-provider/LabelableProvider.mjs",
+    "digest": "ac7dc160a03acd39e758db021e26d09f87e50cbc3512187eb628b3c4660da8db",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/labelable-provider/index.mjs",
+    "digest": "884bf1455880b53281e775e2eb5111757ac7f9eea1495901c7bba663b62f64f0",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/labelable-provider/useAriaLabelledBy.mjs",
+    "digest": "f992c1a88fb8d39376130aac9248a456e5035a3a15ec4796015bde4c6369451f",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/labelable-provider/useLabel.mjs",
+    "digest": "484597364f607c9710d0baa13b0cd557ac099320acd51cac85dc9e39f74ec900",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/labelable-provider/useLabelableId.mjs",
+    "digest": "b35a85570295bb1251b0f8647c24a34d91bae476d3574817245efbb4f29db2bf",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/noop.mjs",
+    "digest": "5a14c5e89ecf0e494e773657ca367810a580e546ba7d562a58aaecdcd508bfcc",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/reason-parts.mjs",
+    "digest": "b1e9bb76a80e9d71f4c3a3e7b3503372e6280807f40e2a94771e1c82599b2e40",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/reasons.mjs",
+    "digest": "4e4004344e8e5d003797a7ed89077e2e54dfa222ce14bc55085ffac7f3dbe1f1",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/stateAttributesMapping.mjs",
+    "digest": "8e1345c197a950924406906074525b44c3d32d8c20305027e2486012efcde228",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/useAnimationsFinished.mjs",
+    "digest": "997e0c6b10254c638703538650f80d716b6f0342b3b78a0e2f64f111651795ff",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/useBaseUiId.mjs",
+    "digest": "aa4cf08c9eb323fae5b83d7d8a0f97701927145889b6430208a1c598d5014a95",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/useOpenChangeComplete.mjs",
+    "digest": "c7e2ecac88c4e2185f221f8f35344f22ec8d8ed0acfcc977ddf6e17014956f2c",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/useRenderElement.mjs",
+    "digest": "21c8dfe7a44516ecbdeb85ed42e12db1ba1ae417a8427d280b8ed627d006d0a4",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/useTransitionStatus.mjs",
+    "digest": "1691d05e13949a4df7ab93f6f679d7368cb0c45444f4d2338451ca233689fff9",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "internals/useValueChanged.mjs",
+    "digest": "1987d62086d97fda4d22833ec574cb680119fad61edb09500c289cf6354426be",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "merge-props/index.mjs",
+    "digest": "0833e55be9920ff787cedb7ea623e97ac9bab28961e0e11aa4a56d36d6074dd2",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "merge-props/mergeProps.mjs",
+    "digest": "85c9b7afe4b9392f731e8ad4cef6dbcb3da4e7367c81fa478929cf6e6c7f9a9e",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "tooltip/trigger/TooltipTriggerDataAttributes.mjs",
+    "digest": "4712c1a04d4bef60bbf87eb8f1d86c251b409e9351b1eba60e1f9975bfe6b00a",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "utils/CommonPopupDataAttributes.mjs",
+    "digest": "485e8f72910e3353c409441cbaa984f5cfe0b1194339520464bd91edccb4ef1f",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "utils/CommonTriggerDataAttributes.mjs",
+    "digest": "a9c94182182a0129c13eea967231e528e71ee81d976e6dfc6565594185642112",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "utils/getFiniteAnimations.mjs",
+    "digest": "887659d0be059bfec69b45458873cd923879da8c5223825a58104dbbfb6df500",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "utils/popupStateMapping.mjs",
+    "digest": "783e4111944fbe3ecd3711831fe03df8a3540a7e47a1a1d8ffac77429e2b9a8f",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "utils/resolveClassName.mjs",
+    "digest": "03eee8826b34c8863e313b62c495c437f3e5596277b3464691f38483462a939e",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "utils/resolveRef.mjs",
+    "digest": "c78b9726f1b2229e6e24feb50054dbbbe9003c4ca3e9b45cca0a55eebf16df02",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "utils/resolveStyle.mjs",
+    "digest": "a9d016d80a54ed09949cb9095d3fd6854c9a3bcdd000ab094ac24eab418743d1",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/react",
+    "version": "1.9.0",
+    "lockPath": "node_modules/@base-ui/react",
+    "source": "utils/useRegisteredLabelId.mjs",
+    "digest": "1fc9a2d076a72d0d9f0b7668efffe5058b785cbffc2b0d12448eb092f2c8dd98",
+    "archiveIntegrity": "sha512-S8CSYosASBKtpL8SWUfS78rFElfLijiCgA7oHOK22jCJ95FULsYyKwBNFOgudt0RA+/7yNc7F81bOvQnRgbBiQ=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "createLogOnce.mjs",
+    "digest": "1f800dafbb96fc3fd3b54d8b6997a424387409946f498e31f843770b5b9e1751",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "empty.mjs",
+    "digest": "22158d7dba2fd30d6ef5c95db1ac8be26b3214a27ef5b7af2e90a6d597e17299",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "error.mjs",
+    "digest": "eabd1dc1506b88f980990b153da6fbef0f0cdd23652d45524ba4f182c1ea0321",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "formatErrorMessage.mjs",
+    "digest": "37836b29292936dbce04b3cbcc412b8937f91ca39b03c1cb75b361c6cb3e5df7",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "getReactElementRef.mjs",
+    "digest": "88f349905b8ff1c2d0704b2c7bc279cb7dc95820c91fb5a0cc308d4ef8446d6c",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "mergeObjects.mjs",
+    "digest": "3cda66677f81f516b9301eb3d5a717950be194e6099358a30c18e2f1e5f187de",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "owner.mjs",
+    "digest": "0eceef9549f291548fef1e0d07df4985149c8ff07566a6e76e1907c089ea22e2",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "platform/engine.mjs",
+    "digest": "44d516640670a6b2f77074781d80d88403d3c8f413a3a3bb45b0e74d4b39f58d",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "platform/env.mjs",
+    "digest": "787ae57ca9ae0bf329ec931a0a6c194249ed76aa67c8ad8d2046215a12aea2bc",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "platform/index.mjs",
+    "digest": "ca5fff0a5c397ed40a9aa8d6710b0b325a6d5a1d3d97ba433d3619308d6a15ce",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "platform/media-query.mjs",
+    "digest": "f7b3bd346947e6b251422db90aa51c8685bb8130efc4430c9000bd25f0f02f71",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "platform/os.mjs",
+    "digest": "1caeffef50258784bae8e99f11045328723e88ad999cf0164f1bac03b8eb55cc",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "platform/parts.mjs",
+    "digest": "6e85c7480997cdd7aea1fd9b7c9b4baf4df4dd3f591b8e1879dcd60eb71d6cc3",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "platform/screen-reader.mjs",
+    "digest": "56c8d1de75383da0ac8545ec8ed982918fa8824c12c7f67bcadd9ff192125f43",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "platform/shared.mjs",
+    "digest": "bad2035a2206f9515c0945dc3ded1496b996f8095794066dbeb014b41f22bb00",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "reactVersion.mjs",
+    "digest": "eb874d943f20542eb5847ba29727fa42b8c7c3ecbfc9788b7b09ee2cbc5df1a9",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "safeReact.mjs",
+    "digest": "8b2eca3c6c65b9c3bd0387968037b79d243b9a70be9fa9c2b8e1a23b9fb9de12",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "shadowDom.mjs",
+    "digest": "602e35f304cefba22b792957c061acd08337eae233373acf8e8c79db4b8c8997",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "useAnimationFrame.mjs",
+    "digest": "9b03cf4e8b36e218b346505f404b6f18d1707115891a896ea90be04ffebe76b3",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "useForcedRerendering.mjs",
+    "digest": "5b7e12ab0b7e223713fe875867d7c9f822c372cff397a281ec84bb1f1c1bb06d",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "useId.mjs",
+    "digest": "56dfe824e136b6c74b8044b74b5a79b546e1ca3283a4dcc3e2a6e45429e66d2d",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "useIsoLayoutEffect.mjs",
+    "digest": "08e03c070ef8fb5b36d312d561d2c7823fff8b98cc7b4ec5f8079128a557642b",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "useMergedRefs.mjs",
+    "digest": "af2bf169f819dad3dd7749dc9dc210837d7c46f81d502ff66068ebe90cc7e241",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "useOnMount.mjs",
+    "digest": "1f5adc191c075ca14546dc67c820fe29e8e976ebdbdd331373057258ad6fb32c",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "useRefWithInit.mjs",
+    "digest": "9a56b296c711e519f44067b53164b404e06ecad1debb0ef7624cd32be6f05e6f",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "useStableCallback.mjs",
+    "digest": "5b30b0bd68c60776fa3295a2fdf7be8030061b64894c83913aede21763b87d92",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "useTimeout.mjs",
+    "digest": "a2df474c09994018574ad16007d712225141785d84a98c50b6c38af9004124d5",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@base-ui/utils",
+    "version": "0.5.0",
+    "lockPath": "node_modules/@base-ui/utils",
+    "source": "warn.mjs",
+    "digest": "9d68727b0a51f3db072b18148da2515fe3c590d383fcc0d9bc8a8c9aa49876f7",
+    "archiveIntegrity": "sha512-dYGGcEttjkYiMoa5nHm8vLaJ2UcuTWxo3BFAwOYXeRg/q7UVVvA6cacEIXEs3FgBfK1CGtW1ptElqs7wsx+t9A=="
+  },
+  {
+    "package": "@floating-ui/utils",
+    "version": "0.2.12",
+    "lockPath": "node_modules/@floating-ui/utils",
+    "source": "dist/floating-ui.utils.dom.mjs",
+    "digest": "b6658b1eac47e2917e6d10ebbeefb9c4ac9a166f0052bed6e08c871ed848b680",
+    "archiveIntegrity": "sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww=="
+  },
+  {
+    "package": "@floating-ui/utils",
+    "version": "0.2.12",
+    "lockPath": "node_modules/@floating-ui/utils",
+    "source": "dist/floating-ui.utils.mjs",
+    "digest": "f53b3ea1eec15af77ca9def295b8f40f6d65706acfc5aaac4801ca3ca21ef7bd",
+    "archiveIntegrity": "sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww=="
+  },
+  {
+    "package": "react",
+    "version": "19.2.4",
+    "lockPath": "node_modules/react",
+    "source": "cjs/react-jsx-runtime.production.js",
+    "digest": "1e46f15002696985e80c61d47aaa30dabb03c954270a690f5f7dfbbacfa9002b",
+    "archiveIntegrity": "sha512-9nfp2hYpCwOjAN+8TZFGhtWEwgvWHXqESH8qT89AT/lWklpLON22Lc8pEtnpsZz7VmawabSU0gCjnj8aC0euHQ=="
+  },
+  {
+    "package": "react",
+    "version": "19.2.4",
+    "lockPath": "node_modules/react",
+    "source": "cjs/react.production.js",
+    "digest": "6a3554a5287116df819640334924348287618dcdcd7124a05eb126dcbbecd5f9",
+    "archiveIntegrity": "sha512-9nfp2hYpCwOjAN+8TZFGhtWEwgvWHXqESH8qT89AT/lWklpLON22Lc8pEtnpsZz7VmawabSU0gCjnj8aC0euHQ=="
+  },
+  {
+    "package": "react",
+    "version": "19.2.4",
+    "lockPath": "node_modules/react",
+    "source": "index.js",
+    "digest": "60caffdecbdc5db3bc4ec4e83df9488345ccb271d07533b9210bf5750918d97e",
+    "archiveIntegrity": "sha512-9nfp2hYpCwOjAN+8TZFGhtWEwgvWHXqESH8qT89AT/lWklpLON22Lc8pEtnpsZz7VmawabSU0gCjnj8aC0euHQ=="
+  },
+  {
+    "package": "react",
+    "version": "19.2.4",
+    "lockPath": "node_modules/react",
+    "source": "jsx-runtime.js",
+    "digest": "b392951a77d0a2e6a6bd017e49d768481ae5b63c4109c6c31f622cf7b2433edc",
+    "archiveIntegrity": "sha512-9nfp2hYpCwOjAN+8TZFGhtWEwgvWHXqESH8qT89AT/lWklpLON22Lc8pEtnpsZz7VmawabSU0gCjnj8aC0euHQ=="
+  },
+  {
+    "package": "react-dom",
+    "version": "19.2.4",
+    "lockPath": "node_modules/react-dom",
+    "source": "cjs/react-dom-client.production.js",
+    "digest": "764ffa6adc2c9b02b4dc00f4a58ef13d050e7825898bd9e5dc808d3a3f9d4bb9",
+    "archiveIntegrity": "sha512-AXJdLo8kgMbimY95O2aKQqsz2iWi9jMgKJhRBAxECE4IFxfcazB2LmzloIoibJI3C12IlY20+KFaLv+71bUJeQ=="
+  },
+  {
+    "package": "react-dom",
+    "version": "19.2.4",
+    "lockPath": "node_modules/react-dom",
+    "source": "cjs/react-dom.production.js",
+    "digest": "7a5e56724be242e34ddc14f9d0dc7fc6a32f1367ae994f02d3699b00c085eff4",
+    "archiveIntegrity": "sha512-AXJdLo8kgMbimY95O2aKQqsz2iWi9jMgKJhRBAxECE4IFxfcazB2LmzloIoibJI3C12IlY20+KFaLv+71bUJeQ=="
+  },
+  {
+    "package": "react-dom",
+    "version": "19.2.4",
+    "lockPath": "node_modules/react-dom",
+    "source": "client.js",
+    "digest": "00e348ab3d6bc2eef908345d0bc4e008c95bcfecec060dfda5c4967953761396",
+    "archiveIntegrity": "sha512-AXJdLo8kgMbimY95O2aKQqsz2iWi9jMgKJhRBAxECE4IFxfcazB2LmzloIoibJI3C12IlY20+KFaLv+71bUJeQ=="
+  },
+  {
+    "package": "react-dom",
+    "version": "19.2.4",
+    "lockPath": "node_modules/react-dom",
+    "source": "index.js",
+    "digest": "ba1a3e33489f868371561777607e3ee5091df0f7ea3f1a10f789d6b86e4c1505",
+    "archiveIntegrity": "sha512-AXJdLo8kgMbimY95O2aKQqsz2iWi9jMgKJhRBAxECE4IFxfcazB2LmzloIoibJI3C12IlY20+KFaLv+71bUJeQ=="
+  },
+  {
+    "package": "scheduler",
+    "version": "0.27.0",
+    "lockPath": "node_modules/scheduler",
+    "source": "cjs/scheduler.production.js",
+    "digest": "679adff761d31e9426604f80c0e99be44a3e6f4c6834b0218ecf0312a67c171f",
+    "archiveIntegrity": "sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q=="
+  },
+  {
+    "package": "scheduler",
+    "version": "0.27.0",
+    "lockPath": "node_modules/scheduler",
+    "source": "index.js",
+    "digest": "145965504d60007bc25486ab930b0367867dcd5d579ccd343c148d69349a7cfb",
+    "archiveIntegrity": "sha512-eNv+WrVbKu1f3vbYJT/xtiF5syA5HPIMtf9IgY/nKg0sWqzAUEvqY/xm7OcZc/qafLx/iO9FgOmeSAp4v5ti/Q=="
+  }
+]

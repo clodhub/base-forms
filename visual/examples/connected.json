@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "id": "base-forms-connected",
+  "title": "Base UI forms: connected consumer",
+  "status": "example",
+  "view": "component",
+  "focus": "component",
+  "definitions": [
+    {
+      "id": "com.clodhub.base-forms",
+      "name": "Base UI forms",
+      "kind": "component",
+      "status": "example",
+      "package": "pkg:clod/com.clodhub/base-forms",
+      "version": "0.1.0",
+      "ports": [
+        {
+          "id": "form",
+          "name": "Form",
+          "direction": "output",
+          "kind": "interface",
+          "type": "com.clodhub/form",
+          "version": "1.0.0"
+        }
+      ],
+      "settings": []
+    },
+    {
+      "id": "consumer",
+      "name": "Example application consumer",
+      "kind": "application",
+      "status": "example",
+      "revision": "0.1.0",
+      "ports": [
+        {
+          "id": "form",
+          "name": "Form",
+          "direction": "input",
+          "kind": "interface",
+          "type": "com.clodhub/form",
+          "version": "1.0.0",
+          "required": true,
+          "cardinality": "one"
+        }
+      ],
+      "settings": []
+    }
+  ],
+  "instances": [
+    {
+      "id": "component",
+      "name": "Base UI forms",
+      "definition": "com.clodhub.base-forms",
+      "configuration": {}
+    },
+    {
+      "id": "consumer",
+      "name": "Example consumer",
+      "definition": "consumer",
+      "configuration": {}
+    }
+  ],
+  "connections": [
+    {
+      "source": {
+        "instance": "component",
+        "port": "form"
+      },
+      "target": {
+        "instance": "consumer",
+        "port": "form"
+      }
+    }
+  ]
+}
